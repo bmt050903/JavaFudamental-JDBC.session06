@@ -111,6 +111,8 @@ public class Bai3 {
                     seacrchProvinceCode(licensePlates,sc);
                     break;
                 case 5:
+                    sortLicensePlates(licensePlates);
+                    break;
                 case 6:
                     System.out.println("Thoát");
                     break;
